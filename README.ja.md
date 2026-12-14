@@ -1,6 +1,6 @@
 <table>
 <tr>
-<td valign="middle"><img src="https://mivork.pages.dev/images/logo-light.png" alt="mivork" width="140" /></td>
+<td valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="https://mivork.pages.dev/images/logo-dark.png"><img src="https://mivork.pages.dev/images/logo-light.png" alt="mivork" width="140"></picture></td>
 <td valign="middle"><b><a href="README.md">English</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></b></td>
 </tr>
 </table>
@@ -20,6 +20,6 @@
 
 ---
 
-<img src="https://mivork.pages.dev/images/logo-light.png" alt="mivork" width="90" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://mivork.pages.dev/images/logo-dark.png"><img src="https://mivork.pages.dev/images/logo-light.png" alt="mivork" width="90"></picture>
 
 *Languages: [English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md)*
