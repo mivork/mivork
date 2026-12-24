@@ -6,7 +6,7 @@
 </table>
 
 <div align="center">
-<img src="assets/images/kazuki_header.gif" alt="ヘッダー" width="100%" />
+<img src="assets/images/kazuki_header.png" alt="ヘッダー" width="100%" />
 </div>
 
 ### はじめまして、mivork です
